@@ -1,0 +1,9 @@
+{
+  "name": "Expedition",
+  "identifier": "com.expedition.tabletopcompanion.source",
+  "subtitle": "Tabletop companion updates",
+  "description": "Official distribution feed for Expedition. New builds appear here after publication.",
+  "website": "https://github.com/ryanmitra17-beep/Expedition-Releases",
+  "apps": [],
+  "news": []
+}
