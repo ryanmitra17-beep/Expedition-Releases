@@ -11,10 +11,18 @@
       "developerName": "Expedition",
       "subtitle": "Your tabletop expedition companion",
       "localizedDescription": "Guided setup, session tracking, save and resume, journal, and optional offline neural narration.",
-      "iconURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.0/icon.png",
+      "iconURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.1/icon.png",
       "tintColor": "#C79A57",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-10T03:54:39Z",
+          "localizedDescription": "Expedition 0.4.1: app improvements and fixes.",
+          "downloadURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.1/Expedition-unsigned.ipa",
+          "size": 12046191,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.0",
           "date": "2026-12-10T03:23:08Z",
@@ -36,5 +44,5 @@
     }
   ],
   "news": [],
-  "iconURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.0/icon.png"
+  "iconURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.1/icon.png"
 }
