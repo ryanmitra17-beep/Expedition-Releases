@@ -11,10 +11,18 @@
       "developerName": "Expedition",
       "subtitle": "Your tabletop expedition companion",
       "localizedDescription": "Guided setup, session tracking, save and resume, journal, and optional offline neural narration.",
-      "iconURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.2/icon.png",
+      "iconURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.3/icon.png",
       "tintColor": "#C79A57",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.4.3",
+          "date": "2026-12-10T11:57:47Z",
+          "localizedDescription": "Card-aligned action colours and pictograms, simpler setup, guided location arrivals and quick vital trackers.",
+          "downloadURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.3/Expedition-unsigned.ipa",
+          "size": 12103512,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.2",
           "date": "2026-12-10T05:55:12Z",
@@ -49,11 +57,11 @@
           }
         ]
       },
-      "version": "0.4.2",
-      "versionDate": "2026-12-10T05:55:12Z",
-      "versionDescription": "Manual narration only; natural female neural voice enabled by default, explicit iOS fallback, replay and scrubbing.",
-      "downloadURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.2/Expedition-unsigned.ipa",
-      "size": 12051241,
+      "version": "0.4.3",
+      "versionDate": "2026-12-10T11:57:47Z",
+      "versionDescription": "Card-aligned action colours and pictograms, simpler setup, guided location arrivals and quick vital trackers.",
+      "downloadURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.3/Expedition-unsigned.ipa",
+      "size": 12103512,
       "screenshotURLs": [],
       "permissions": [
         {
@@ -64,6 +72,6 @@
     }
   ],
   "news": [],
-  "iconURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.2/icon.png",
+  "iconURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.3/icon.png",
   "sourceURL": "https://raw.githubusercontent.com/ryanmitra17-beep/Expedition-Releases/main/apps.json"
 }
