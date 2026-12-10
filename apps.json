@@ -18,7 +18,7 @@
         {
           "version": "0.4.1",
           "date": "2026-12-10T03:54:39Z",
-          "localizedDescription": "Expedition 0.4.1: app improvements and fixes.",
+          "localizedDescription": "Swipe right or long-press a saved expedition to delete it, with confirmation and protection for other saves.",
           "downloadURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.1/Expedition-unsigned.ipa",
           "size": 12046191,
           "minOSVersion": "17.0"
@@ -40,9 +40,22 @@
             "usageDescription": "Capture an optional table checkpoint photo."
           }
         ]
-      }
+      },
+      "version": "0.4.1",
+      "versionDate": "2026-12-10T03:54:39Z",
+      "versionDescription": "Swipe right or long-press a saved expedition to delete it, with confirmation and protection for other saves.",
+      "downloadURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.1/Expedition-unsigned.ipa",
+      "size": 12046191,
+      "screenshotURLs": [],
+      "permissions": [
+        {
+          "type": "camera",
+          "usageDescription": "Capture an optional table checkpoint photo."
+        }
+      ]
     }
   ],
   "news": [],
-  "iconURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.1/icon.png"
+  "iconURL": "https://github.com/ryanmitra17-beep/Expedition-Releases/releases/download/v0.4.1/icon.png",
+  "sourceURL": "https://raw.githubusercontent.com/ryanmitra17-beep/Expedition-Releases/main/apps.json"
 }
